@@ -1,0 +1,32 @@
+{
+  "best_model": "xgboost",
+  "sample_size": 50000,
+  "rows_after_cleaning": 49891,
+  "target_rate": 0.1485839129301878,
+  "metrics": [
+    {
+      "model": "xgboost",
+      "accuracy": 0.7001703577512777,
+      "precision": 0.2737631184407796,
+      "recall": 0.6156439649359406,
+      "f1": 0.3789954337899543,
+      "roc_auc": 0.7189238154831975
+    },
+    {
+      "model": "random_forest",
+      "accuracy": 0.6949594147710192,
+      "precision": 0.26094946401225116,
+      "recall": 0.5745111260957518,
+      "f1": 0.35888795282224095,
+      "roc_auc": 0.704633642994744
+    },
+    {
+      "model": "logistic_regression",
+      "accuracy": 0.6542739753482313,
+      "precision": 0.24138837759663423,
+      "recall": 0.6190155091031693,
+      "f1": 0.3473325766174801,
+      "roc_auc": 0.6917520505464949
+    }
+  ]
+}
